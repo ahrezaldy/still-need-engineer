@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Bancakan 2026 template palette. The hex values are sampled from the template artwork. */
+:root {
+  --bg: #fff1df;
+  --bg-soft: #f8e3c8;
+  --fg: #14131a;
+  --fg-muted: #5f574d;
+  --line: #ecd5b6;
+  --brand: #1739d9;
+  --brand-soft: #dfe4fb;
+  --accent: #ffca19;
+  --orange: #ff6025;
+  --pink: #f984c0;
+  --danger: #d63a12;
+  --safe: #00846a;
+  --navy: #101c62;
+  --card: #ffffff;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-soft: var(--bg-soft);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-accent: var(--accent);
+  --color-orange: var(--orange);
+  --color-pink: var(--pink);
+  --color-danger: var(--danger);
+  --color-safe: var(--safe);
+  --color-navy: var(--navy);
+  --color-card: var(--card);
+  --font-sans: var(--font-roboto);
+  --font-mono: var(--font-roboto-mono);
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-roboto), system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--brand);
+  color: white;
+}

@@ -333,6 +333,26 @@ export function Takeaway() {
         <span className="h-2 w-2 rounded-full bg-orange" />
         <span className="text-fg-muted">Questions?</span>
       </motion.div>
+
+      <motion.a
+        href="https://chat.whatsapp.com/Gafg6mZXgFaCydmb3bW8W2?s=cl&p=a&iam=2"
+        target="_blank"
+        rel="noreferrer"
+        className="absolute right-[120px] top-[112px] flex items-center gap-4"
+        initial={{ opacity: 0, scale: 0.8 }}
+        animate={{ opacity: 1, scale: 1 }}
+        exit={{ opacity: 0, transition: EXIT }}
+        transition={{ delay: 1.7, ...spring.bouncy }}
+      >
+        <span className="text-right text-[17px] font-semibold leading-tight text-fg-muted">
+          Join the
+          <br />
+          <span className="text-fg">SWE Growth</span>
+          <br />
+          WhatsApp group
+        </span>
+        <Image src="/brand/whatsapp-qr.svg" alt="QR code to join the SWE Growth WhatsApp group" width={160} height={160} className="rounded-xl shadow-md" unoptimized />
+      </motion.a>
     </BandFrame>
   );
 }
